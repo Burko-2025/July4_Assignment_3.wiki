@@ -11,6 +11,3 @@ Have a correction, fun fact, or idea?
 - Twitter/X: [@hockeywikibot](https://x.com/hockeywikibot) 
 - Email: nhlfanwikiteam@google.com
 
-## 🧊 Community
-- Join our [Discord server](#) (if you have one)
-- Follow project updates in the [Discussions](https://github.com/Burko-2025/j/discussions) tab
